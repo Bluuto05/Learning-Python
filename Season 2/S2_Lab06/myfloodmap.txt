@@ -1,0 +1,11 @@
+1 3
+100
+HHH  HH
+      H
+HH HH H
+H  HH H
+H H   H
+H    HH
+HHH HHH
+H     H
+HHHHHHH
